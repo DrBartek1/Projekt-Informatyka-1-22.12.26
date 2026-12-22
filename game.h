@@ -53,7 +53,7 @@ private:
     const float STREFA_MAX_PRZERWA = 16.f;
     const float STREFA_CZAS_TRWANIA = 6.0f;
 
-    // szanse na nagrody w procentach (jak chcesz czesciej bombe/strzale to tu zmien liczby)
+    // szanse na nagrody w procentach
     const int SZANSA_PALETKA_PROC = 10;
     const int SZANSA_STRZALA_PROC = 5;
     const int SZANSA_BOMBA_PROC = 5;
