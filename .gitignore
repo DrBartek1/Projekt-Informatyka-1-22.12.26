@@ -1,0 +1,12 @@
+*.o
+*.exe
+*.obj
+zapis.txt
+savegame.txt
+save.txt
+test_save.txt
+test_save_legacy.txt
+wyniki.txt
+.vscode/
+mingw64/
+SFML/
